@@ -13,7 +13,7 @@ header {
 body {
     background-color: black;
     background-image: url("../img/mohg.jpg");
-    background-size: 50%;
+    background-size: 75%;
     background-position: center;
     background-repeat: repeat;
     background-blend-mode: none;
@@ -27,42 +27,13 @@ body {
 }
 
 h2 {
-    text-shadow: 1px 1px #000000;
-}
-
-#me {
-    cursor: grab;
-    border-color: #FF0000;
-    border-width: 5px;
-    border-style: solid;
-    border-radius: 20%;
-    background-color: black;
-}
-
-#lorian {
-    font-size: 35pt;
+    font-size: 30pt;
     font-weight: bold;
     font-family: "EB Garamond", "serif";
     -webkit-text-stroke-color: #000000;
     -webkit-text-stroke-width: .5px;
-    text-shadow: 1px 1px #000000;
-}
-
-#bio p {
-    margin-top: 10px;
-    margin-bottom: 10px;
     text-shadow: 2px 2px #000000;
 }
-
-#bio {
-    background-color: black;
-    border: 2px solid #FF0000;
-    align-items: center;
-    margin-right: 25%;
-    margin-left: 25%;
-}
-
-
 
 #bob {
     filter: hue-rotate(145deg);
@@ -75,14 +46,60 @@ h2 {
     width: 150px;
 }
 
-/* Hobbies Section */
-#hobbies {
+/* Bio Section */
+#me {
+    cursor: grab;
+    border-color: #FF0000;
+    border-width: 5px;
+    border-style: solid;
+    border-radius: 20%;
+    background-color: black;
+    max-width: 640px;
+}
+
+#lorian {
+    font-size: 35pt;
+    font-weight: bold;
+    font-family: "EB Garamond", "serif";
+    -webkit-text-stroke-color: #000000;
+    -webkit-text-stroke-width: .5px;
+    text-shadow: 2px 2px #000000;
+}
+
+#bio p {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px #000000;
+}
+
+#bio {
     background-color: black;
     border: 2px solid #FF0000;
     align-items: center;
-    margin-top: 20px;
-    margin-right: 25%;
-    margin-left: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 640px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 100%;
+}
+
+
+
+
+/* Hobbies Section */
+
+#hobbies-list {
+    background-color: black;
+    border: 2px solid #FF0000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    margin: 0 auto;
+    max-width: 640px;
 }
 
 #hobbies li {
@@ -92,7 +109,14 @@ h2 {
 
 #hobbies hr {
     border: 1px solid #FF0000;
+    max-width: 640px;
 }
+
+#games-list,
+#bands-list {
+    font-size: 15pt;
+}
+
 
 /*Gallery Section*/
 
@@ -103,13 +127,32 @@ h2 {
 
 #gallery hr {
     border: 1px solid #FF0000;
+    max-width: 640px;
 }
 
+#gallery figcaption {
+    max-width: 640px;
+    margin-bottom: 25px;
+    margin-top: 5px;
+    color: #FF0000;
+    background-color: #000000;
+    border: 1px solid #FF0000;
+    padding: 5px;
+}
+
+#gallery figure,
+#gallery figcaption {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
 
 /* Lit Section */
 #lit {
-    margin-right: 15%;
-    margin-left: 15%;
+    max-width: 640px;
+    margin: 0 auto;
 }
 
 
@@ -121,8 +164,10 @@ h2 {
 #lit div {
     background-color: #000000;
     border: 1px solid #ff0000;
-    padding: 3px;
-    border-radius: 3%;
+    padding: 5px;
+    max-width: 100%;
+    columns: 40rem;
+
 }
 
 #lit hr {
@@ -143,5 +188,3 @@ h2 {
     margin-bottom: 5px;
 
 }
-
-/*Footer*/
