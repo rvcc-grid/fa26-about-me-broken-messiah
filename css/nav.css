@@ -1,0 +1,107 @@
+/* make scrolling smooth */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 
+ get rid of padding & sizing on body so
+ header is at top
+*/
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+/* add some padding back to rest of page */
+
+main {
+    padding: 2vw;
+}
+
+/* navbar */
+nav {
+    background-color: #000000;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+}
+
+/* logo */
+.logo {
+    display: flex;
+    align-items: center;
+    padding-left: 2vw;
+    padding-right: 2vw;
+    text-align: center;
+    margin: 0 auto;
+
+}
+
+/* navigation list */
+
+.navbar-links li {
+    list-style: none;
+    padding: 0.5em 0;
+}
+
+
+
+
+.navbar-links ul {
+    padding:0;
+}
+  
+
+/*  
+ style all a tags in header 
+ and then on hover
+*/
+.navbar-links a {
+    color: white;
+    text-decoration: none;
+}
+.navbar-links a:hover {
+    background-color: #FF0000;
+}
+
+
+
+
+/* 
+media query for non-mobile nav bar
+min-width set to width of nav elements 
+such that no text wraps 
+*/
+
+@media (min-width: 640px) {
+    nav {
+        background-color: #000000;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .navbar-links ul {
+        display: flex;
+        align-items: center;
+        font-size: 25pt;
+        padding: 1vw;
+
+    }
+
+    .navbar-links li {
+        padding: 0 1vw;
+    }
+
+
+    nav h1 {
+        font-size: 25pt;
+    }
+
+    .logo {
+        padding: 1vw;
+        margin-left: 1vw;
+    }
+}
