@@ -150,7 +150,7 @@ h2 {
 
 #lit p {
     text-align: left;
-    
+
 }
 
 #lit div {
@@ -209,6 +209,7 @@ h2 {
     list-style-type: none;
     padding: 0;
     margin: 0;
+    margin-bottom: 10px;
 }
 
 #contact fieldset {
@@ -216,6 +217,15 @@ h2 {
     background-color: black;
     padding: 10px;
     margin-bottom: 10px;
+}
+
+#message {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    resize: none;
+    box-sizing: border-box;
+    margin-top: 10px;
 }
 
 /* Media Queries for Mobile Devices */
