@@ -32,11 +32,12 @@
                     <li><a class="nav-links" href=#hobbies>Hobbies</a></li>
                     <li><a class="nav-links" href=#gallery>Gallery</a></li>
                     <li><a class="nav-links" href=#lit>Literature</a></li>
+                    <li><a class="nav-links" href=#contact>Contact Me</a></li>
                 </ul>
             </div>
-            
+
         </nav>
-    <h1>Welcome, Honored Guest</h1>
+        <h1>Welcome, Honored Guest</h1>
     </header>
 
     <main>
@@ -126,6 +127,33 @@
 
             </div>
         </article>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <fieldset>
+                    <legend>Contact Form</legend>
+                    <input type="hidden" name="access_key" value="13abe423-8109-4767-89f2-ead4204c80c2">
+                    <input type="hidden" name="subject" value="New message from my About Me page">
+                    <input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-broken-messiah/thanks.html">
+                    <input type="text" name="name" placeholder="Name" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <textarea name="message" placeholder="Message" required></textarea>
+                    <p>Would You Like Me to Follow Up?</p>
+                    <ul>
+                        <li>
+                            <input type="radio" name="followup" value="yes" id="yes">
+                            <label for="yes">Yes</label>
+                        </li>
+                        <li>
+                            <input type="radio" name="followup" value="no" id="no">
+                            <label for="no">No</label>
+                        </li>
+                    </ul>
+                    <button type="submit">Submit</button>
+                </fieldset>
+            </form>
+        </section>
 
     </main>
     <br>

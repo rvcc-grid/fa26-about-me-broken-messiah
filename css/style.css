@@ -144,27 +144,31 @@ h2 {
 
 /* Lit Section */
 #lit {
-    max-width: 640px;
     margin: 0 auto;
 }
 
 
 #lit p {
     text-align: left;
-    clear: both;
+    
 }
 
 #lit div {
     background-color: #000000;
     border: 1px solid #ff0000;
     padding: 5px;
-    max-width: 100%;
-    columns: 40rem;
+    max-width: 900px;
+    width: 95%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
 
 }
 
 #lit hr {
     border: 1px solid #FF0000;
+    max-width: 900px;
+    width: 95%;
 }
 
 #lit p::first-letter {
@@ -180,6 +184,38 @@ h2 {
     margin-right: 5px;
     margin-bottom: 5px;
 
+}
+
+/*Contact Section*/
+#contact {
+    max-width: 640px;
+    margin: 0 auto;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+#contact legend {
+    font-size: 20pt;
+    font-weight: bold;
+    font-family: "EB Garamond", "serif";
+    -webkit-text-stroke-color: #000000;
+    -webkit-text-stroke-width: .5px;
+    text-shadow: 2px 2px #000000;
+    text-align: center;
+}
+
+#contact ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#contact fieldset {
+    border: 2px solid #FF0000;
+    background-color: black;
+    padding: 10px;
+    margin-bottom: 10px;
 }
 
 /* Media Queries for Mobile Devices */
