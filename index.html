@@ -134,8 +134,8 @@
                     <input type="hidden" name="subject" value="New message from my About Me page">
                     <input type="hidden" name="redirect"
                         value="https://rvcc-grid.github.io/fa26-about-me-broken-messiah/thanks.html">
-                    <input type="text" name="name" placeholder="Name" required>
-                    <input type="email" name="email" placeholder="Email" required>
+                    <input id="name" type="text" name="name" placeholder="Name" required>
+                    <input id="email" type="email" name="email" placeholder="Email" required>
                     <textarea id="message" name="message" placeholder="Message" required></textarea>
                     <p>Would You Like Me to Follow Up?</p>
                     <ul>
@@ -148,7 +148,7 @@
                             <label for="no">No</label>
                         </li>
                     </ul>
-                    <button type="submit">Submit</button>
+                    <button type="submit" id="submit">Submit</button>
                 </fieldset>
             </form>
         </section>
