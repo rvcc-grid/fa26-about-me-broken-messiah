@@ -35,7 +35,7 @@ h2 {
     text-shadow: 2px 2px #000000;
 }
 
-#logo {
+#chunko {
     max-width: 100px;
     height: auto;
     padding: 5px;
@@ -53,6 +53,8 @@ h2 {
     border-radius: 20%;
     background-color: black;
     max-width: 640px;
+    transition: filter 5s ease;
+    filter: none;
 }
 
 #me:hover {
