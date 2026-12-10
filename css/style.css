@@ -35,11 +35,15 @@ h2 {
     text-shadow: 2px 2px #000000;
 }
 
-#bob {
-    filter: hue-rotate(145deg);
-
+#logo {
+    max-width: 100px;
+    height: auto;
+    padding: 5px;
+    margin: 0 auto;
+    margin-right: 5px;
+    border: 1px double #FF0000;
+    border-radius: 10px;
 }
-
 /* Bio Section */
 #me {
     cursor: grab;
@@ -49,6 +53,13 @@ h2 {
     border-radius: 20%;
     background-color: black;
     max-width: 640px;
+}
+
+#me:hover {
+    transition: cursor 0.5s ease;
+    transition: filter 5s ease;
+    cursor: grabbing;
+    filter: invert(100%);
 }
 
 #lorian {
@@ -105,8 +116,7 @@ h2 {
     max-width: 640px;
 }
 
-#games-list,
-#bands-list {
+.list-items {
     font-size: 15pt;
 }
 
