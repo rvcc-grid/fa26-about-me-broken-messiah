@@ -153,6 +153,15 @@ h2 {
     align-items: center;
 
 }
+#knicks, #guitar, #marat {
+    transition: transform 0.5s ease;
+}
+
+#knicks:hover, #guitar:hover, #marat:hover{
+    cursor: zoom-in;
+    transition: transform 0.5s ease;
+    transform:scale(1.1);
+}
 
 /*Video Section*/
 #video {
