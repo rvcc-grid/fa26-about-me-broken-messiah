@@ -33,7 +33,7 @@
                     <li><a class="nav-links" href=#hobbies>Hobbies</a></li>
                     <li><a class="nav-links" href=#gallery>Gallery</a></li>
                     <li><a class="nav-links" href=#video>Video</a></li>
-                    <li><a class="nav-links" href=#lit>Literature</a></li>
+                    <li><a class="nav-links" href=#lit>Blog</a></li>
                     <li><a class="nav-links" href=#contact>Contact Me</a></li>
                 </ul>
             </div>
@@ -134,24 +134,33 @@
             <figcaption>Showcase of my midterm project</figcaption>
         </section>
         <article id="lit">
-            <h2>Dracula - Bram Stoker</h2>
+            <h2>Hover Effects in HTML/CSS</h2>
             <hr>
-            <div>
-                <p>I am beginning to feel this nocturnal existence tell on me. It is destroying my nerve. I start at my
-                    own shadow, and am full of all sorts of horrible imaginings. God knows that there is ground for my
-                    terrible fear in this accursed place! I looked out over the beautiful expanse, bathed in soft yellow
-                    moonlight till it was almost as light as day.</p>
+            <div id="blog-contents">
+                <p>If you couldn't already tell, I enjoy using hover effects in my webpage (seriously try hovering over
+                    some of the images I promise it'll be worth it). Hover effects are a really cool and easy way to
+                    give life to a webpage.</p>
 
-                <p>We kept on ascending, with occasional periods of quick descent, but in the main always ascending.
-                    Suddenly, I became conscious of the fact that the driver was in the act of pulling up the horses in
-                    the courtyard of a vast ruined castle, from whose tall black windows came no ray of light, and whose
-                    broken battlements showed a jagged line against the moonlit sky.</p>
+                <p>Hover effects are created using the pseudoclass “:hover” in CSS, which tells the specified code to
+                    trigger when the user hovers their cursor over the element. The basic syntax for this is
+                    "element:hover" followed by properties and effects enclosed inside curly braces. Hover effects can
+                    be utilized in a ton of ways for how easy they are to create.</p>
 
-                <p>How these papers have been placed in sequence will be made manifest in the reading of them. All
-                    needless matters have been eliminated, so that a history almost at variance with the possibilities
-                    of later-day belief may stand forth as simple fact. There is throughout no statement of past things
-                    wherein memory may err, for all the records chosen are exactly contemporary, given from the
-                    standpoints and within the range of knowledge of those who made them.</p>
+
+                <p>Below is an image with a hover effect I've added to it, along with the code that implements it:</p>
+                <div class="nathan-hover">
+                    <img src="img/nathan.JPEG" id="nathan" alt="Nathan Fielder">
+                    <img src="img/ssofex.png" id="ssofex" alt="Code for hover effect">
+                </div>
+
+                <p>The hover effect I made here rotates Nathan along the X axis when the user hovers over it. By using
+                    the "transition-duration" property, the transition can be customized to either happen instantly or
+                    be painfully slow, and anything in between. I also used the "transition-duration" property to
+                    control the speed of the image returning to normal when the user moves their cursor away. This is
+                    super important for making your hover effects look smooth instead of being an eyesore. I also added
+                    the "transition-timing-function" property to make the hover effect linear, rather than the default
+                    timing function: "ease".<span style="font-size: 8pt; color:white;">I forgot to set the timing to linear when the
+                        effect ends so it looks kinda weird.</span></p>
 
             </div>
         </article>

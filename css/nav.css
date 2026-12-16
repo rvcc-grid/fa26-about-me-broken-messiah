@@ -86,7 +86,7 @@ such that no text wraps
     .navbar-links ul {
         display: flex;
         align-items: center;
-        font-size: 25pt;
+        font-size: 22pt;
         padding: 1vw;
 
     }
