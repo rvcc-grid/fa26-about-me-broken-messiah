@@ -23,16 +23,22 @@
     <header>
         <nav class="navbar">
             <div class="logo">
-                <img src="img/bob.svg" alt="Bob" id="bob">
+                <img src="img/bloodflame chunko.jpg" alt="Logo" id="chunko">
                 <h1>About Me</h1>
             </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle">
+                <div class="hamburger"></div>
+                <div class="close"></div>
+            </label>
+            
             <div class="navbar-links">
                 <ul>
                     <li><a class="nav-links" href=#lorian>Biography</a></li>
                     <li><a class="nav-links" href=#hobbies>Hobbies</a></li>
                     <li><a class="nav-links" href=#gallery>Gallery</a></li>
                     <li><a class="nav-links" href=#video>Video</a></li>
-                    <li><a class="nav-links" href=#lit>Literature</a></li>
+                    <li><a class="nav-links" href=#lit>Blog</a></li>
                     <li><a class="nav-links" href=#contact>Contact Me</a></li>
                 </ul>
             </div>
@@ -44,17 +50,17 @@
     <main>
         <div class="bio">
             <section id="about-me">
-                <img src="img/avataaars.png" alt="Inaccurate avatar resembling myself" id="me"
-                    title="Peel off my skin?">
+                <img src="img/me2.JPEG" alt="Picture of myself" id="me" title="Peel off my skin?">
                 <div>
                     <p id="lorian">Lorian</p>
                 </div>
             </section>
 
             <section id="bio">
-                <p>Computer Science Major</p>
-                <p>Mediocre Guitarist</p>
-                <p>Genji Main</p>
+                <p>I'm a Computer Science Major at RVCC which is how I ended up creating this whole webpage.</p>
+                <p>I was born with the disorder Ehlers-Danlos Syndrome, and it's fucked up my life a lot. But alas, I
+                    have persevered and remain here to give you an idea of what I am.</p>
+
             </section>
         </div>
 
@@ -65,15 +71,25 @@
                 <div id="hobbies-list">
                     <ul>
                         <li>Video Games</li>
-                        <ul id="games-list">
-                            <li>Elden Ring</li>
-                            <li>Overwatch</li>
-                            <li>Dark Souls Trilogy</li>
-                            <li>Guilty Gear -Strive-</li>
+                        <ul id="games-list" class="list-items">
+                            <li>Elden Ring<br>
+                                If it wasn't obvious, Elden Ring is my favorite game ever. I've played it for over 2000
+                                hours and I never get sick of it. The game is a masterpiece and has changed my views on
+                                life itself.</li>
+                            <li>Overwatch<br>
+                                This game is like a scorned ex-lover. Like nicotine. It completely shatters your faith
+                                in humanity and yet I cannot stop playing it.
+                            </li>
+                            <li>Dark Souls Trilogy<br>
+                                The predecessors of Elden Ring, the Dark Souls games are all amazing. Each game has a
+                                unique atmosphere and gameplay quirks that make it so fun to learn.
+                            </li>
+                            <li>Guilty Gear -Strive-<br>
+                                Strive is the first competitive fighting game I've actually enjoyed playing.
+                            </li>
                         </ul>
-                        <li>Playing Guitar</li>
                         <li>Listening to Music</li>
-                        <ul id="bands-list">
+                        <ul id="bands-list" class="list-items">
                             <li>Pierce the Veil</li>
                             <li>Loathe</li>
                             <li>2hollis</li>
@@ -81,6 +97,13 @@
                             <li>Bladee</li>
                             <li>ecco2k</li>
                             <li>Silverstein</li>
+                        </ul>
+                        <li>Playing Guitar</li>
+                        <ul class="list-items">
+                            <li style="list-style: none;">I can play guitar and a little bit of piano, though I'm pretty
+                                rusty at playing either.
+                                I've been playing guitar for over 6 years now, and in highschool I performed a few
+                                times.</li>
                         </ul>
                     </ul>
                 </div>
@@ -94,10 +117,12 @@
                         id="knicks">
                     <figcaption>My Friends and I Celebrating the Knicks Championship <br>(circa 2026)</figcaption>
                     <br>
-                    <img src="img/atomicsunshine.JPEG" alt="Me playing guitar in highschool." id="guitar">
+                    <img src="img/atomicsunshine.JPEG" alt="Me playing guitar in highschool." id="guitar"
+                        title="My outfit was atrocious that day">
                     <figcaption>Me Playing Guitar in Highschool <br>(circa 2022)</figcaption>
                     <br>
-                    <img src="img/deathofmarat.JPEG" alt="The Death of Marat painting." id="marat">
+                    <img src="img/deathofmarat.JPEG" alt="The Death of Marat painting." id="marat"
+                        title="Yes I'm aware this painting in the Louvre is not the real painting quit correcting me">
                     <figcaption>The Death of Marat photographed by me <br>(circa 1793)</figcaption>
                 </figure>
 
@@ -111,27 +136,36 @@
                 title="YouTube video player" frameborder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                <figcaption>Showcase of my midterm project</figcaption>
+            <figcaption>Showcase of my midterm project</figcaption>
         </section>
         <article id="lit">
-            <h2>Dracula - Bram Stoker</h2>
+            <h2>Hover Effects in HTML/CSS</h2>
             <hr>
-            <div>
-                <p>I am beginning to feel this nocturnal existence tell on me. It is destroying my nerve. I start at my
-                    own shadow, and am full of all sorts of horrible imaginings. God knows that there is ground for my
-                    terrible fear in this accursed place! I looked out over the beautiful expanse, bathed in soft yellow
-                    moonlight till it was almost as light as day.</p>
+            <div id="blog-contents">
+                <p>If you couldn't already tell, I enjoy using hover effects in my webpage (seriously try hovering over
+                    some of the images I promise it'll be worth it). Hover effects are a really cool and easy way to
+                    give life to a webpage.</p>
 
-                <p>We kept on ascending, with occasional periods of quick descent, but in the main always ascending.
-                    Suddenly, I became conscious of the fact that the driver was in the act of pulling up the horses in
-                    the courtyard of a vast ruined castle, from whose tall black windows came no ray of light, and whose
-                    broken battlements showed a jagged line against the moonlit sky.</p>
+                <p>Hover effects are created using the pseudoclass “:hover” in CSS, which tells the specified code to
+                    trigger when the user hovers their cursor over the element. The basic syntax for this is
+                    "element:hover" followed by properties and effects enclosed inside curly braces. Hover effects can
+                    be utilized in a ton of ways for how easy they are to create.</p>
 
-                <p>How these papers have been placed in sequence will be made manifest in the reading of them. All
-                    needless matters have been eliminated, so that a history almost at variance with the possibilities
-                    of later-day belief may stand forth as simple fact. There is throughout no statement of past things
-                    wherein memory may err, for all the records chosen are exactly contemporary, given from the
-                    standpoints and within the range of knowledge of those who made them.</p>
+
+                <p>Below is an image with a hover effect I've added to it, along with the code that implements it:</p>
+                <div class="nathan-hover">
+                    <img src="img/nathan.JPEG" id="nathan" alt="Nathan Fielder">
+                    <img src="img/ssofex.png" id="ssofex" alt="Code for hover effect">
+                </div>
+
+                <p>The hover effect I made here rotates Nathan along the X axis when the user hovers over it. By using
+                    the "transition-duration" property, the transition can be customized to either happen instantly or
+                    be painfully slow, and anything in between. I also used the "transition-duration" property to
+                    control the speed of the image returning to normal when the user moves their cursor away. This is
+                    super important for making your hover effects look smooth instead of being an eyesore. I also added
+                    the "transition-timing-function" property to make the hover effect linear, rather than the default
+                    timing function: "ease".<span style="font-size: 8pt; color:white;">I forgot to set the timing to linear when the
+                        effect ends so it looks kinda weird.</span></p>
 
             </div>
         </article>
@@ -168,6 +202,8 @@
     <br>
     <footer>
         &copy; 2026 James Moro
+        <p><a href="https://github.com/rvcc-grid/fa26-about-me-broken-messiah"
+                style="background-color:#FF0000; color:black;">GitHub Repo Link</a></p>
     </footer>
 
 
