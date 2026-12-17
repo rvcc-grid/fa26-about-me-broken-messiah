@@ -1,13 +1,13 @@
 /* make scrolling smooth */
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 /* 
  get rid of padding & sizing on body so
  header is at top
 */
-body{
+body {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
@@ -51,9 +51,9 @@ nav {
 
 
 .navbar-links ul {
-    padding:0;
+    padding: 0;
 }
-  
+
 
 /*  
  style all a tags in header 
@@ -63,11 +63,85 @@ nav {
     color: white;
     text-decoration: none;
 }
+
 .navbar-links a:hover {
     background-color: #FF0000;
 }
 
+/*
 
+ style the hamburger menu icon
+*/
+.hamburger {
+    position: relative;
+    width: 50px;
+    height: 6px;
+    background-color: white;
+    margin: 1em auto;
+    align-items: center;
+    display: flex;
+}
+
+.hamburger::before,
+.hamburger::after {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 6px;
+    background-color: white;
+}
+
+.hamburger::before {
+    top: -16px;
+}
+
+.hamburger::after {
+    top: 16px;
+}
+
+.close {
+    position: relative;
+    width: 50px;
+    height: 6px;
+    background-color: white;
+    margin: 1em auto;
+    align-items: center;
+    display: flex;
+    transform: rotate(45deg);
+}
+
+.close::before {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 6px;
+    background-color: white;
+    transform: rotate(90deg);
+}
+
+.navbar {
+    label .hamburger {
+        display: none;
+    }
+
+    #menu-toggle {
+        display: none;
+    }
+
+    #menu-toggle:checked~.navbar-links {
+        display: none;
+    }
+
+    #menu-toggle:checked~label .hamburger {
+        display: flex;
+    }
+
+    #menu-toggle:checked~label .close {
+        display: none;
+    }
+
+
+}
 
 
 /* 
@@ -103,5 +177,14 @@ such that no text wraps
     .logo {
         padding: 1vw;
         margin-left: 1vw;
+    }
+
+    .navbar input, .navbar label {
+        margin-right: 30px;
+        margin-top: auto;
+    }
+
+    .close {
+        display: none;
     }
 }

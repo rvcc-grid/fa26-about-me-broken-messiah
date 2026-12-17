@@ -10,6 +10,7 @@ My color scheme mostly consists of black and different shades of red because tho
 ## Citations
 Background image from _Elden Ring_, developed by FromSoftware and published by Bandai Namco.
 
+### Source for Blog Article
 https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:hover
 
 ## License
